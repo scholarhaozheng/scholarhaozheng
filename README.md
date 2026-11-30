@@ -20,7 +20,7 @@
 <a href="assets/projects/knowcast-architecture.png">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/knowcast-mobile.svg">
-  <img src="assets/v4/knowcast.svg" alt="KNOWCAST — Metro OD forecasting and path-flow estimation. Transportation knowledge shapes the features, training objective, and model architecture. Encoder–decoder inference diagram adapted from Figure 3. Transportation Research Part C, 2026. Paper and pseudocode companion. Click to inspect the original figure." width="1200">
+  <img src="assets/v4/knowcast.svg" alt="KNOWCAST — Metro OD forecasting and path-flow estimation with transportation knowledge. Encoder–decoder inference from Figure 3. Transportation Research Part C, 2026. Open the architecture figure." width="1200">
 </picture>
 </a>
 
@@ -31,7 +31,7 @@
 <a href="assets/projects/mobility-boston.png">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/mobility-mobile.svg">
-  <img src="assets/v4/mobility.svg" alt="Mobility Computation Lab — City data, travel demand, and assignment. Actual Boston road, zone, and access geometry adapted from the original project figure. Documented city cases, GMNS workflows, and traffic-assignment experiments. Guided by Prof. Xuesong Zhou. Click to inspect the original figure." width="1200">
+  <img src="assets/v4/mobility.svg" alt="Mobility Computation Lab — City data, travel demand and assignment. Boston roads, zones and physical access points. GMNS workflows and traffic-assignment experiments, guided by Prof. Xuesong Zhou. Open the network figure." width="1200">
 </picture>
 </a>
 
@@ -42,7 +42,7 @@
 <a href="assets/projects/truck-robot-logistics.png">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/truck-mobile.svg">
-  <img src="assets/v4/truck.svg" alt="Truck–robot logistics — Space–time networks and branch-and-price for urban express logistics. Main truck routes and local robot tours traced from the original figure. Transportation Research Record, Accepted. Click to inspect the original figure." width="1200">
+  <img src="assets/v4/truck.svg" alt="Truck–robot logistics — Space–time networks and branch-and-price for urban express logistics. Truck circuits coordinate with local robot routes. Transportation Research Record, Accepted. Open the routing figure." width="1200">
 </picture>
 </a>
 
@@ -53,7 +53,7 @@
 <a href="https://doi.org/10.1080/10298436.2026.2708283">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/pavement-mobile.svg">
-  <img src="assets/v4/pavement.svg" alt="Pavement maintenance scheduling — Published in the International Journal of Pavement Engineering, 2026. Rule-based task generation and branch-and-price route optimisation for pavement maintenance operations. Route geometry adapted from the final manuscript case-study figure. Read the published paper." width="1200">
+  <img src="assets/v4/pavement.svg" alt="Pavement maintenance scheduling — Rule-based task generation and branch-and-price route optimisation. Case-study maintenance sites and vehicle routes. International Journal of Pavement Engineering, 2026. Read the paper." width="1200">
 </picture>
 </a>
 
@@ -64,7 +64,7 @@
 <a href="assets/projects/shuttle-service-design.svg">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/shuttle-mobile.svg">
-  <img src="assets/v4/shuttle.svg" alt="Customized shuttle transit — Published in Information, 12(10), 429, 2021. Demand-responsive routing with passenger transfers for spatiotemporally uneven demand, using ALNS and Tabu Search. Figure 1 restyled while preserving its original spatial layout, vehicle sequence, passenger groups, and transfer relationships. Click to inspect the full diagram." width="1200">
+  <img src="assets/v4/shuttle.svg" alt="Customized shuttle transit — Demand-responsive routing with passenger transfers, using ALNS and Tabu Search. Information, 12(10), 429, 2021. Open the service diagram." width="1200">
 </picture>
 </a>
 
