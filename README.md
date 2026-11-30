@@ -72,4 +72,15 @@
 
 <br>
 
+<a href="https://scholarhaozheng.github.io/DISCERN/">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/v4/discern-mobile.svg">
+  <img src="assets/v4/discern.svg" alt="DISCERN — Discrete Choice with Embedded Representation Networks. Calibrating interpretable route-choice models from observed OD flows through an auxiliary prediction task. Research in progress. Explore the method." width="1200">
+</picture>
+</a>
+
+<p><a href="https://scholarhaozheng.github.io/DISCERN/"><img src="assets/links/project-website.svg" width="134" height="24" alt="Project website"></a> &nbsp; &nbsp; <a href="https://github.com/scholarhaozheng/DISCERN"><img src="assets/links/repository.svg" width="103" height="24" alt="Repository"></a> &nbsp; &nbsp; <a href="https://github.com/scholarhaozheng/DISCERN/blob/main/PSEUDOCODE_GUIDE.md"><img src="assets/links/pseudocode-guide.svg" width="154" height="24" alt="Pseudocode guide"></a></p>
+
+<br>
+
 <p><a href="https://scholarhaozheng.github.io/#publications"><img src="assets/links/full-publication-list.svg" width="164" height="24" alt="Full publication list"></a> &nbsp; &nbsp; <a href="https://scholarhaozheng.github.io/#research"><img src="assets/links/research-experience.svg" width="187" height="24" alt="Research &amp; experience"></a></p>

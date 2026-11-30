@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="820" viewBox="0 0 600 820" role="img" aria-labelledby="title desc">
+<title id="title">DISCERN — Discrete Choice with Embedded Representation Networks</title>
+<desc id="desc">Research in progress on calibrating route-choice models from observed OD flows. Choice probabilities project to Choice-driven Section Traversal Probability (CSTP), an encoder forms a representation, and a GAT–GRU predictor combines it with historical OD flows. Prediction loss against observed OD flows calibrates the choice model and auxiliary weights. The calibrated choice model is retained for route-choice inference; in hybrid TasteNet–MNL, TasteNet remains part of that model.</desc>
+<defs><marker id="forward" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#577b8c"/></marker><marker id="back" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#2b8a7d"/></marker></defs>
+<rect x=".75" y=".75" width="598.5" height="818.5" rx="16" fill="#f5f8f7" stroke="#d5e1e9" stroke-width="1.5"/>
+<text x="34" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#617989" letter-spacing=".5">06 / BEHAVIORAL MODELING</text>
+<text x="30" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#16344b">DISCERN</text>
+<text x="34" y="177" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#435f71">Route-choice calibration</text>
+<text x="34" y="215" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#435f71">from observed OD flows</text>
+<text x="34" y="256" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#617989">Research in progress / Methodology</text>
+<path d="M34 281H566" fill="none" stroke="#d5e1dd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="322" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#536f80">Choice model + auxiliary learner</text>
+<path d="M34 698H566" fill="none" stroke="#d5e1dd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="34" y="746" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#435f71">Observed demand guides calibration;</text>
+<text x="34" y="786" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#435f71">the choice model is retained.</text>
+<rect x="34" y="355" width="218" height="90" rx="7" fill="#214e60" stroke="#214e60" stroke-width="1.4"/>
+<text x="143" y="389" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#ffffff" text-anchor="middle">Choice model</text>
+<text x="143" y="424" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#e2eff0" text-anchor="middle">Utility → probability</text>
+<rect x="326" y="355" width="240" height="90" rx="7" fill="#e8f3f1" stroke="#9cc1ba" stroke-width="1.4"/>
+<text x="446" y="389" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#267c7d" text-anchor="middle">CSTP → Encoder</text>
+<text x="446" y="423" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#435f71" text-anchor="middle">Network representation</text>
+<path d="M252 400H324" fill="none" stroke="#577b8c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#forward)"/>
+<text x="34" y="494" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#617989">Historical OD</text>
+<path d="M108 503V524" fill="none" stroke="#577b8c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#forward)"/>
+<path d="M446 445V480H236V524" fill="none" stroke="#577b8c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#forward)"/>
+<rect x="34" y="526" width="218" height="90" rx="7" fill="#e8f3f1" stroke="#9cc1ba" stroke-width="1.4"/>
+<text x="143" y="563" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#267c7d" text-anchor="middle">OD predictor</text>
+<text x="143" y="597" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#435f71" text-anchor="middle">GAT–GRU</text>
+<rect x="326" y="526" width="240" height="90" rx="7" fill="#f7f6ef" stroke="#c9c7b5" stroke-width="1.4"/>
+<text x="446" y="563" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#566b69" text-anchor="middle">OD loss</text>
+<text x="446" y="597" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#617989" text-anchor="middle">Predicted vs observed</text>
+<path d="M252 571H324" fill="none" stroke="#577b8c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#forward)"/>
+<path d="M446 616V651H20V400H32" fill="none" stroke="#2b8a7d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#back)" stroke-dasharray="5 4"/>
+<text x="300" y="679" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#2b8a7d" text-anchor="middle">Calibrate choice + auxiliary weights</text>
+</svg>
