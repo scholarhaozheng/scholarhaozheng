@@ -83,10 +83,10 @@
 
 <br>
 
-<a href="https://scholarhaozheng.github.io/HeatNet/">
+<a href="assets/projects/heatnet-amsterdam-network.svg">
 <picture>
   <source media="(max-width: 640px)" srcset="assets/v4/heatnet-mobile.svg">
-  <img src="assets/v4/heatnet.svg" alt="HeatNet — Cycling networks under heat stress. Research design and planned scenario analysis linking local thermal conditions, road UTCI, network connectivity, destination access and targeted cooling. Illustration adapted from the project's research schematic. Explore the study design." width="1200">
+  <img src="assets/v4/heatnet.svg" alt="HeatNet — Cycling networks under heat stress. Research design and planned scenario analysis. Amsterdam's low-traffic-stress study network over OpenStreetMap road context, with the original city boundary and scale. The map shows network geometry, without thermal results. Map data: OpenStreetMap contributors. Open the full network map." width="1200">
 </picture>
 </a>
 
