@@ -83,4 +83,15 @@
 
 <br>
 
+<a href="https://scholarhaozheng.github.io/HeatNet/">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/v4/heatnet-mobile.svg">
+  <img src="assets/v4/heatnet.svg" alt="HeatNet — Cycling networks under heat stress. Research design and planned scenario analysis linking local thermal conditions, road UTCI, network connectivity, destination access and targeted cooling. Illustration adapted from the project's research schematic. Explore the study design." width="1200">
+</picture>
+</a>
+
+<p><a href="https://scholarhaozheng.github.io/HeatNet/"><img src="assets/links/project-website.svg" width="134" height="24" alt="Project website"></a> &nbsp; &nbsp; <a href="https://scholarhaozheng.github.io/HeatNet/assets/heatnet-framework.svg"><img src="assets/links/research-framework.svg" width="171" height="24" alt="Research framework"></a> &nbsp; &nbsp; <a href="https://github.com/scholarhaozheng/HeatNet"><img src="assets/links/repository.svg" width="103" height="24" alt="Repository"></a></p>
+
+<br>
+
 <p><a href="https://scholarhaozheng.github.io/#publications"><img src="assets/links/full-publication-list.svg" width="164" height="24" alt="Full publication list"></a> &nbsp; &nbsp; <a href="https://scholarhaozheng.github.io/#research"><img src="assets/links/research-experience.svg" width="187" height="24" alt="Research &amp; experience"></a></p>

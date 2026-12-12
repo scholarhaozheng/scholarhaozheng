@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">HeatNet — Cycling networks under heat stress</title>
+  <desc id="desc">Research design with planned scenario analysis. The research schematic preserves the three map panels from the current HeatNet study-design figure: local thermal modelling, length-weighted road–time UTCI, and a threshold-constrained cycling network. The original street geometry, four road sampling points, three excluded links, and origin and destination markers are retained. Fixed cooling locations update urban form, then heat and network outcomes are recomputed under the same weather, dates, times and thresholds. These panels illustrate the method, not measured city results.</desc>
+  <defs>
+    <linearGradient id="thermal-field" x1="0" y1=".6" x2="1" y2=".4">
+      <stop offset="0" stop-color="#d6e5d7" />
+      <stop offset=".28" stop-color="#e9e8ca" />
+      <stop offset=".48" stop-color="#cf865b" />
+      <stop offset=".63" stop-color="#e2b083" />
+      <stop offset="1" stop-color="#d5e4db" />
+    </linearGradient>
+    <pattern id="model-grid" width="30" height="28" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V28" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1" />
+    </pattern>
+    <pattern id="fine-grid" width="30" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b6c7be" opacity=".55" />
+    </pattern>
+    <marker id="arrow-forest" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 9 5 1 9" fill="none" stroke="#376554" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
+      <path d="m1 1 8 4-8 4" fill="none" stroke="#83968d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <clipPath id="map-clip">
+      <rect width="360" height="280" rx="5" />
+    </clipPath>
+    <g id="city-blocks">
+      <path d="m48 69 65-13 6 54-61 9zM140 54l66 14 3 59-60-12zM235 70l68-14 7 60-73 14zM62 154l61-14 12 61-58 13zM150 143l62 15 6 61-58-13zM240 160l73-15-5 67-61 13z" />
+    </g>
+    <g id="all-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 55 125 35 220 55 315 35M45 140 135 125 225 145 325 130M65 230 150 215 235 240 320 225M35 55 45 140 65 230M125 35 135 125 150 215M220 55 225 145 235 240M315 35 325 130 320 225" />
+    </g>
+    <g id="left-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 55 125 35M45 140 135 125M65 230 150 215M35 55 45 140 65 230M125 35 135 125 150 215" />
+    </g>
+    <g id="right-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M220 55 315 35M225 145 325 130M235 240 320 225M220 55 225 145 235 240M315 35 325 130 320 225" />
+    </g>
+    <g id="threshold-streets" fill="none" stroke-linecap="round">
+      <path d="m125 35 95 20m-85 70 90 20m-75 70 85 25" />
+    </g>
+    <g id="junctions">
+      <circle cx="35" cy="55" r="3.4" />
+      <circle cx="125" cy="35" r="3.4" />
+      <circle cx="220" cy="55" r="3.4" />
+      <circle cx="315" cy="35" r="3.4" />
+      <circle cx="45" cy="140" r="3.4" />
+      <circle cx="135" cy="125" r="3.4" />
+      <circle cx="225" cy="145" r="3.4" />
+      <circle cx="325" cy="130" r="3.4" />
+      <circle cx="65" cy="230" r="3.4" />
+      <circle cx="150" cy="215" r="3.4" />
+      <circle cx="235" cy="240" r="3.4" />
+      <circle cx="320" cy="225" r="3.4" />
+    </g>
+    <g id="destination" fill="#f5f8f7" stroke-width="2.5">
+      <circle r="8" />
+      <circle r="2.4" fill="currentColor" stroke="none" />
+    </g>
+    <g id="heatnet-panel-1">
+      <g clip-path="url(#map-clip)">
+        <rect width="360" height="280" fill="url(#thermal-field)" />
+        <rect width="360" height="280" fill="url(#model-grid)" />
+        <use href="#city-blocks" fill="#f8faf5" fill-opacity=".54" stroke="#fff" stroke-opacity=".7" stroke-width="1" />
+        <use href="#all-streets" stroke="#fffaf0" stroke-width="8" stroke-opacity=".8" />
+        <use href="#all-streets" stroke="#315c68" stroke-width="2.4" stroke-opacity=".85" />
+        <use href="#junctions" fill="#315c68" />
+      </g>
+    </g>
+    <g id="heatnet-panel-2">
+      <rect width="360" height="280" rx="5" fill="#edf3f2" />
+      <rect width="360" height="280" rx="5" fill="url(#fine-grid)" />
+      <use href="#city-blocks" fill="#dfe9e6" />
+      <use href="#all-streets" stroke="#fdfdf8" stroke-width="10" />
+      <use href="#left-streets" stroke="#78a6a2" stroke-width="6" />
+      <use href="#right-streets" stroke="#97aba9" stroke-width="6" />
+      <use href="#threshold-streets" stroke="#be6a42" stroke-width="6" />
+      <use href="#junctions" fill="#f5f8f7" />
+      <path d="m135 125 90 20" fill="none" stroke="#8b4f37" stroke-width="7" />
+      <g fill="#fff9f0" stroke="#8b4f37" stroke-width="1.5">
+        <circle cx="146.25" cy="127.5" r="4.5" />
+        <circle cx="168.75" cy="132.5" r="4.5" />
+        <circle cx="191.25" cy="137.5" r="4.5" />
+        <circle cx="213.75" cy="142.5" r="4.5" />
+      </g>
+    </g>
+    <g id="heatnet-panel-3">
+      <rect width="360" height="280" rx="5" fill="#edf3f2" />
+      <rect width="360" height="280" rx="5" fill="url(#fine-grid)" />
+      <use href="#city-blocks" fill="#e2eae7" />
+      <use href="#left-streets" stroke="#fdfdf8" stroke-width="10" />
+      <use href="#right-streets" stroke="#fdfdf8" stroke-width="10" />
+      <use href="#left-streets" stroke="#2b8a7d" stroke-width="6" />
+      <use href="#right-streets" stroke="#a2afaf" stroke-width="5" />
+      <use href="#threshold-streets" stroke="#c89577" stroke-width="2.5" stroke-dasharray="4 7" />
+      <g stroke="#2b8a7d" color="#2b8a7d">
+        <use href="#destination" transform="translate(125 35)" />
+        <use href="#destination" transform="translate(150 215)" />
+      </g>
+      <g stroke="#829799" color="#829799">
+        <use href="#destination" transform="translate(325 130)" />
+        <use href="#destination" transform="translate(320 225)" />
+      </g>
+      <circle cx="45" cy="140" r="12" fill="#2b8a7d" stroke="#fff" stroke-width="3" />
+      <circle cx="45" cy="140" r="3" fill="#fff" />
+      <path d="M32 140H10" stroke="#2b8a7d" stroke-width="1.5" />
+      <path d="m168 32 13 24m-13 0 13-24M173 126l13 24m-13 0 13-24M185 214l13 24m-13 0 13-24" stroke="#a65f40" stroke-width="2" stroke-linecap="round" />
+    </g>
+    <marker id="card-arrow" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="8.5" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L9 5L1 9" fill="none" stroke="#577b8c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+  <rect x=".75" y=".75" width="1198.5" height="558.5" rx="16" fill="#f5f8f7" stroke="#d5e1e9" stroke-width="1.5" />
+  <text x="48" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#617989" letter-spacing=".7">07 / CLIMATE &amp; MOBILITY</text>
+  <text x="45" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#16344b">HeatNet</text>
+  <text x="48" y="199" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#435f71">Cycling networks</text>
+  <text x="48" y="238" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#435f71">under heat stress</text>
+  <path d="M48 282H455" fill="none" stroke="#d6e3e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="48" y="321" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#1f4e79">Research design</text>
+  <text x="48" y="356" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#617989">Planned scenario analysis</text>
+  <text x="48" y="410" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#617989" letter-spacing=".8">STUDY SCOPE</text>
+  <text x="48" y="442" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#435f71">23 European cities · 2024 weather</text>
+  <path d="M500 40V456" fill="none" stroke="#d6e3e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="535" y="69" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#617989">Research schematic</text>
+  <text x="535" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#435f71">Weather + urban form</text>
+  <text x="625" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#16344b" text-anchor="middle">Local heat</text>
+  <g transform="translate(535 166) scale(0.50000000)">
+    <use href="#heatnet-panel-1" />
+  </g>
+  <text x="625" y="331" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#617989" text-anchor="middle">MRT → UTCI</text>
+  <text x="835" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#16344b" text-anchor="middle">Road–time UTCI</text>
+  <g transform="translate(745 166) scale(0.50000000)">
+    <use href="#heatnet-panel-2" />
+  </g>
+  <text x="835" y="331" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#617989" text-anchor="middle">Length weighting</text>
+  <text x="1045" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#16344b" text-anchor="middle">Threshold network</text>
+  <g transform="translate(955 166) scale(0.50000000)">
+    <use href="#heatnet-panel-3" />
+  </g>
+  <text x="1045" y="331" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#617989" text-anchor="middle">UTCI &gt; τ excluded</text>
+  <path d="M719 236H741" fill="none" stroke="#577b8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#card-arrow)" />
+  <path d="M929 236H951" fill="none" stroke="#577b8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#card-arrow)" />
+  <text x="1045" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#435f71" text-anchor="middle">Connectivity + access</text>
+  <path d="M1045 366V379" fill="none" stroke="#577b8c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#card-arrow)" />
+  <rect x="557" y="383" width="578" height="51" rx="7" fill="#edf4f2" stroke="#c6d9d4" stroke-width="1" />
+  <text x="846" y="415" font-family="Georgia, 'Times New Roman', serif" font-size="21" fill="#2b8a7d" text-anchor="middle">Fixed cooling locations update urban form</text>
+  <path d="M557 408H520V236H532" fill="none" stroke="#577b8c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#card-arrow)" />
+  <text x="535" y="460" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#617989">Same weather, dates, times and thresholds</text>
+  <path d="M48 480H1152" fill="none" stroke="#d6e3e9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="48" y="511" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#435f71">Linking road-level thermal exposure with cycling connectivity,</text>
+  <text x="48" y="543" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#435f71">destination access, and targeted cooling.</text>
+</svg>
