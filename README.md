@@ -94,4 +94,15 @@
 
 <br>
 
+<a href="assets/projects/omdv-static-gtfs-world.svg">
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/v4/omdv-mobile.svg">
+  <img src="assets/v4/omdv.svg" alt="OMDV — Open Mobility Data Visibility. A global evidence audit across 11,422 GHSL urban centres. July 2026 snapshot: 2,883 centres have inside-polygon static GTFS stop evidence in downloaded files. The map shows data visibility, not transit coverage. Open the full map." width="1200">
+</picture>
+</a>
+
+<p><a href="https://scholarhaozheng.github.io/OMDV/"><img src="assets/links/project-website.svg" width="134" height="24" alt="Project website"></a> &nbsp; &nbsp; <a href="https://scholarhaozheng.github.io/OMDV/#evidence"><img src="assets/links/evidence.svg" width="94" height="24" alt="Evidence"></a> &nbsp; &nbsp; <a href="https://github.com/scholarhaozheng/OMDV"><img src="assets/links/repository.svg" width="103" height="24" alt="Repository"></a></p>
+
+<br>
+
 <p><a href="https://scholarhaozheng.github.io/#publications"><img src="assets/links/full-publication-list.svg" width="164" height="24" alt="Full publication list"></a> &nbsp; &nbsp; <a href="https://scholarhaozheng.github.io/#research"><img src="assets/links/research-experience.svg" width="187" height="24" alt="Research &amp; experience"></a></p>
